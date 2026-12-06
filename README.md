@@ -1,10 +1,17 @@
-# Shpëtim Haxhiu
+![A black silicon chip lit by green circuit traces](assets/silicon-banner.webp)
 
-```console
-$ whoami
-shpetimhaxhiu / full-stack engineering + applied AI
+<h1 align="center">Shpëtim Haxhiu</h1>
 
-$ cat stack interests
-stack      TypeScript · React · Next.js · Node.js · Python · PostgreSQL · Linux
-interests  AI agents · voice systems · automation · open source
-```
+<p align="center"><strong>Full-stack engineering · Applied AI</strong></p>
+
+<p align="center">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-151B12?style=flat-square&amp;logo=typescript&amp;logoColor=BDF65A">
+  <img alt="React" src="https://img.shields.io/badge/React-151B12?style=flat-square&amp;logo=react&amp;logoColor=BDF65A">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-151B12?style=flat-square&amp;logo=nextdotjs&amp;logoColor=BDF65A">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-151B12?style=flat-square&amp;logo=nodedotjs&amp;logoColor=BDF65A">
+  <img alt="Python" src="https://img.shields.io/badge/Python-151B12?style=flat-square&amp;logo=python&amp;logoColor=BDF65A">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-151B12?style=flat-square&amp;logo=postgresql&amp;logoColor=BDF65A">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-151B12?style=flat-square&amp;logo=linux&amp;logoColor=BDF65A">
+</p>
+
+<p align="center"><code>~/interests</code> &nbsp; AI agents · Real-time voice · Automation · Open source</p>
