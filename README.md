@@ -2,7 +2,9 @@
 
 <h1 align="center">Shpëtim Haxhiu</h1>
 
-<p align="center"><strong>Full-stack engineering · Applied AI</strong></p>
+<p align="center"><strong>Senior Full-Stack Developer &amp; AI Solutions Architect</strong></p>
+
+<p align="center">I build web apps and use AI to automate everyday work.</p>
 
 <p align="center">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-151B12?style=flat-square&amp;logo=typescript&amp;logoColor=BDF65A">
@@ -15,3 +17,5 @@
 </p>
 
 <p align="center"><code>~/interests</code> &nbsp; AI agents · Real-time voice · Automation · Open source</p>
+
+<p align="center"><a href="https://pito.dev/"><code>↗ pito.dev</code></a></p>
